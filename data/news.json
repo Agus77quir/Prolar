@@ -1,8 +1,15 @@
 {
-  "updatedAt": "2026-11-29T18:31:43-03:00",
-  "updatedLabel": "29/11/2026 18:31",
+  "updatedAt": "2026-12-01T01:21:46-03:00",
+  "updatedLabel": "01/12/2026 01:21",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "Karina Milei teje la alianza con Macri: se mostrará en el estreno de su documental mientras busca los votos en el Congreso",
+      "url": "https://www.perfil.com/politica/karina-milei-teje-la-alianza-con-macri-se-mostrara-en-el-estreno-de-su-documental-mientras-busca-los-votos-en-el-congreso-amlFI8I6hHCc",
+      "source": "Perfil",
+      "publishedAt": "2026-11-30T13:52:24+00:00",
+      "publishedLabel": "30/11/2026"
+    },
     {
       "title": "Mauricio Macri invitó a Patricia Bullrich al estreno de su documental",
       "url": "https://www.perfil.com/politica/mauricio-macri-invito-a-patricia-bullrich-al-estreno-de-su-documental-aoFAQ4w5ppUC",
@@ -30,13 +37,6 @@
       "source": "Perfil",
       "publishedAt": "2026-11-27T03:00:08+00:00",
       "publishedLabel": "27/11/2026"
-    },
-    {
-      "title": "El director del documental del gobierno de Macri contó los entretelones de la defensa de la gobernabilidad y los momentos de crisis",
-      "url": "https://www.perfil.com/modo-fontevecchia/el-director-del-documental-del-gobierno-de-macri-conto-los-entretelones-de-la-defensa-de-la-gobernabilidad-y-los-momentos-de-crisis-aGhg10n55MqB",
-      "source": "Perfil",
-      "publishedAt": "2026-11-26T19:24:14+00:00",
-      "publishedLabel": "26/11/2026"
     }
   ]
 }
