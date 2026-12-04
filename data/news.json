@@ -1,42 +1,42 @@
 {
-  "updatedAt": "2026-12-03T13:12:47-03:00",
-  "updatedLabel": "03/12/2026 13:12",
+  "updatedAt": "2026-12-04T18:46:19-03:00",
+  "updatedLabel": "04/12/2026 18:46",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "Pablo Avelluto: “Macri se siente padre fundador del Gobierno actual”",
+      "url": "https://www.perfil.com/modo-fontevecchia/pablo-avelluto-macri-se-siente-padre-fundador-del-gobierno-actual-a0b6z8Y3NQQ0",
+      "source": "Perfil",
+      "publishedAt": "2026-12-04T19:25:58+00:00",
+      "publishedLabel": "04/12/2026"
+    },
+    {
+      "title": "Rompió el martillo y no saludó a Lula: Milei asumió la presidencia pro tempore del Mercosur",
+      "url": "https://www.perfil.com/politica/rompio-el-martillo-y-no-saludo-a-lula-milei-asumio-la-presidencia-pro-tempore-del-mercosur-ay1uh0y0zOKO",
+      "source": "Perfil",
+      "publishedAt": "2026-12-04T19:11:56+00:00",
+      "publishedLabel": "04/12/2026"
+    },
+    {
+      "title": "Aprobaron el Presupuesto 2027 en la Ciudad con acuerdo del PRO y La Libertad Avanza y rechazo del peronismo",
+      "url": "https://www.perfil.com/politica/aprobaron-el-presupuesto-2027-en-la-ciudad-con-acuerdo-del-pro-y-la-libertad-avanza-y-rechazo-del-peronismo-a8Oq03u7chH4",
+      "source": "Perfil",
+      "publishedAt": "2026-12-04T00:12:50+00:00",
+      "publishedLabel": "03/12/2026"
+    },
+    {
+      "title": "Jorge Macri celebró la aprobación del Presupuesto 2027 para CABA y destacó la baja de patentes",
+      "url": "https://www.perfil.com/politica/jorge-macri-celebro-la-aprobacion-del-presupuesto-2027-para-caba-y-destaco-la-baja-de-patentes-aYbPY0V7pfvi",
+      "source": "Perfil",
+      "publishedAt": "2026-12-03T23:50:45+00:00",
+      "publishedLabel": "03/12/2026"
+    },
     {
       "title": "Biocombustibles consiguió dictamen en Diputados y Provincias Unidas tendrían un acuerdo con el PRO por la silla en la Magistratura",
       "url": "https://www.perfil.com/politica/biocombustibles-consiguio-dictamen-en-diputados-y-provincias-unidas-tendrian-un-acuerdo-con-el-pro-por-la-silla-en-la-magistratura-avdq57l1DBkY",
       "source": "Perfil",
       "publishedAt": "2026-12-03T15:15:34+00:00",
       "publishedLabel": "03/12/2026"
-    },
-    {
-      "title": "Jorge Macri defendió su gestión, habló de su futuro político y criticó al kirchnerismo: “Representa el caos y el desorden”",
-      "url": "https://www.perfil.com/politica/jorge-macri-defendio-su-gestion-respaldo-a-milei-y-apunto-contra-el-kirchnerismo-representa-el-caos-y-el-desorden-akUd35W5VTgS",
-      "source": "Perfil",
-      "publishedAt": "2026-12-03T11:46:10+00:00",
-      "publishedLabel": "03/12/2026"
-    },
-    {
-      "title": "La señal de Macri a Milei: el PRO va a acompañar a LLA para que no le pase lo mismo que a él",
-      "url": "https://www.clarin.com/politica/senal-macri-milei-pro-va-acompanar-lla-pase-mismo_0_y51YDQA8Xz.html",
-      "source": "Clarín",
-      "publishedAt": "2026-12-03T09:01:55+00:00",
-      "publishedLabel": "03/12/2026"
-    },
-    {
-      "title": "Odiseo, Milei, Macri",
-      "url": "https://www.perfil.com/politica/odiseo-milei-macri-aQNhZ0A9vrDE",
-      "source": "Perfil",
-      "publishedAt": "2026-12-03T08:30:00+00:00",
-      "publishedLabel": "03/12/2026"
-    },
-    {
-      "title": "Lilia Lemoine pidió por el regreso de Manuel Adorni en pleno revés judicial y en medio del acercamiento con el PRO",
-      "url": "https://www.perfil.com/politica/lilia-lemoine-pidio-por-el-regreso-de-manuel-adorni-a4bv56Q0eCP9",
-      "source": "Perfil",
-      "publishedAt": "2026-12-02T22:50:35+00:00",
-      "publishedLabel": "02/12/2026"
     }
   ]
 }
