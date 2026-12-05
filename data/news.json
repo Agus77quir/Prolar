@@ -1,8 +1,15 @@
 {
-  "updatedAt": "2026-12-04T18:46:19-03:00",
-  "updatedLabel": "04/12/2026 18:46",
+  "updatedAt": "2026-12-05T18:39:52-03:00",
+  "updatedLabel": "05/12/2026 18:39",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "Jorge Macri logró aprobar el Presupuesto y allana el camino hacia un acuerdo con LLA",
+      "url": "https://www.perfil.com/politica/jorge-macri-logro-aprobar-el-presupuesto-y-allana-el-camino-hacia-un-acuerdo-con-lla-aztpZ3O6pprY",
+      "source": "Perfil",
+      "publishedAt": "2026-12-05T05:41:56+00:00",
+      "publishedLabel": "05/12/2026"
+    },
     {
       "title": "Pablo Avelluto: “Macri se siente padre fundador del Gobierno actual”",
       "url": "https://www.perfil.com/modo-fontevecchia/pablo-avelluto-macri-se-siente-padre-fundador-del-gobierno-actual-a0b6z8Y3NQQ0",
@@ -29,13 +36,6 @@
       "url": "https://www.perfil.com/politica/jorge-macri-celebro-la-aprobacion-del-presupuesto-2027-para-caba-y-destaco-la-baja-de-patentes-aYbPY0V7pfvi",
       "source": "Perfil",
       "publishedAt": "2026-12-03T23:50:45+00:00",
-      "publishedLabel": "03/12/2026"
-    },
-    {
-      "title": "Biocombustibles consiguió dictamen en Diputados y Provincias Unidas tendrían un acuerdo con el PRO por la silla en la Magistratura",
-      "url": "https://www.perfil.com/politica/biocombustibles-consiguio-dictamen-en-diputados-y-provincias-unidas-tendrian-un-acuerdo-con-el-pro-por-la-silla-en-la-magistratura-avdq57l1DBkY",
-      "source": "Perfil",
-      "publishedAt": "2026-12-03T15:15:34+00:00",
       "publishedLabel": "03/12/2026"
     }
   ]
