@@ -1,8 +1,15 @@
 {
-  "updatedAt": "2026-12-08T21:28:36-03:00",
-  "updatedLabel": "08/12/2026 21:28",
+  "updatedAt": "2026-12-10T01:50:05-03:00",
+  "updatedLabel": "10/12/2026 01:50",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "El Consejo de la Magistratura quedó completo tras un acuerdo entre Provincias Unidas y el PRO",
+      "url": "https://nuevarioja.com.ar/politica/el-consejo-de-la-magistratura-quedo-completo-tras-un-acuerdo-entre-provincias-unidas-y-el-pro.htm",
+      "source": "Nueva Rioja",
+      "publishedAt": "",
+      "publishedLabel": ""
+    },
     {
       "title": "Mauricio Macri encabezará el cierre anual de la Escuela de Dirigentes del PRO",
       "url": "https://www.perfil.com/politica/mauricio-macri-encabezara-el-cierre-anual-de-la-escuela-de-dirigentes-del-pro-a7ROZ4Q0Ra5t",
@@ -29,13 +36,6 @@
       "url": "https://www.perfil.com/politica/el-candidato-es-jorge-macri-la-condicion-del-pro-de-la-ciudad-para-un-acuerdo-con-la-libertad-avanza-aX4SB0m6U5Wk",
       "source": "Perfil",
       "publishedAt": "2026-12-06T22:40:20+00:00",
-      "publishedLabel": "06/12/2026"
-    },
-    {
-      "title": "Caputo cuestionó a un periodista y se desligó del endeudamiento durante el macrismo",
-      "url": "https://www.perfil.com/politica/caputo-cuestiono-a-un-periodista-y-se-desligo-del-endeudamiento-durante-el-macrismo-amYTb1o5vMP1",
-      "source": "Perfil",
-      "publishedAt": "2026-12-06T20:12:28+00:00",
       "publishedLabel": "06/12/2026"
     }
   ]
