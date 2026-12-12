@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T03:54:03-03:00",
-  "updatedLabel": "11/12/2026 03:54",
+  "updatedAt": "2026-12-12T03:52:15-03:00",
+  "updatedLabel": "12/12/2026 03:52",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
     {
@@ -9,6 +9,13 @@
       "source": "El Independiente",
       "publishedAt": "",
       "publishedLabel": ""
+    },
+    {
+      "title": "Los gestos de Jorge Macri que acercan al PRO y a LLA",
+      "url": "https://www.perfil.com/politica/los-gestos-de-jorge-macri-que-acercan-al-pro-y-a-lla-aO7BF1i5xWWQ",
+      "source": "Perfil",
+      "publishedAt": "2026-12-12T05:33:39+00:00",
+      "publishedLabel": "12/12/2026"
     },
     {
       "title": "Macri: “Si los argentinos vamos a seguir creyendo que nuestro futuro depende de algún iluminado, estamos perdidos”",
@@ -29,13 +36,6 @@
       "url": "https://www.perfil.com/politica/sturzenegger-cuestiono-a-la-uca-y-reavivo-una-polemica-con-macri-aAgpu5k391mP",
       "source": "Perfil",
       "publishedAt": "2026-12-10T14:07:18+00:00",
-      "publishedLabel": "10/12/2026"
-    },
-    {
-      "title": "Qué esconde el film de Macri: la daga a Larreta y el aviso a Milei",
-      "url": "https://www.perfil.com/politica/que-esconde-el-film-de-macri-la-daga-a-larreta-y-el-aviso-a-milei-aD4je5M9Jo96",
-      "source": "Perfil",
-      "publishedAt": "2026-12-10T14:04:28+00:00",
       "publishedLabel": "10/12/2026"
     }
   ]
