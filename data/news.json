@@ -1,14 +1,21 @@
 {
-  "updatedAt": "2026-12-13T02:27:40-03:00",
-  "updatedLabel": "13/12/2026 02:27",
+  "updatedAt": "2026-12-14T01:45:40-03:00",
+  "updatedLabel": "14/12/2026 01:45",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
     {
-      "title": "Las Leonas le ganaron a China en el debut de la FIH Pro League 2026/2027",
-      "url": "https://www.elindependiente.com.ar/pagina.php?id=388229",
-      "source": "El Independiente",
-      "publishedAt": "",
-      "publishedLabel": ""
+      "title": "Mauricio Macri mantiene abierta la negociación con Milei, pero deja jugar a Lacunza y dilata un acuerdo para marzo",
+      "url": "https://www.clarin.com/politica/mauricio-macri-mantiene-abierta-negociacion-milei-deja-jugar-lacunza-dilata-acuerdo-marzo_0_S0sEu8uouy.html",
+      "source": "Clarín",
+      "publishedAt": "2026-12-13T19:49:50+00:00",
+      "publishedLabel": "13/12/2026"
+    },
+    {
+      "title": "Rutas rotas: el think tank de Macri le pasa facturas a Milei",
+      "url": "https://www.perfil.com/economia/rutas-rotas-el-think-tank-de-macri-le-pasa-facturas-a-milei-aJdk81n9i7Sy",
+      "source": "Perfil",
+      "publishedAt": "2026-12-13T07:05:51+00:00",
+      "publishedLabel": "13/12/2026"
     },
     {
       "title": "Los gestos de Jorge Macri que acercan al PRO y a LLA",
@@ -18,25 +25,18 @@
       "publishedLabel": "12/12/2026"
     },
     {
+      "title": "Las Leonas le ganaron a China en el debut de la FIH Pro League 2026/2027",
+      "url": "https://www.elindependiente.com.ar/pagina.php?id=388229",
+      "source": "El Independiente",
+      "publishedAt": "",
+      "publishedLabel": ""
+    },
+    {
       "title": "Macri: “Si los argentinos vamos a seguir creyendo que nuestro futuro depende de algún iluminado, estamos perdidos”",
       "url": "https://www.perfil.com/politica/macri-si-los-argentinos-vamos-a-seguir-creyendo-que-nuestro-futuro-depende-de-algun-iluminado-estamos-perdidos-aQKpV9T1UB7v",
       "source": "Perfil",
       "publishedAt": "2026-12-11T05:51:16+00:00",
       "publishedLabel": "11/12/2026"
-    },
-    {
-      "title": "Mauricio Macri afirmó que el acuerdo electoral con La Libertad Avanza está en “stand by”",
-      "url": "https://www.perfil.com/politica/macri-afirmo-que-el-acuerdo-con-la-libertad-avanza-esta-en-stand-by-amMPQ3h8fnnt",
-      "source": "Perfil",
-      "publishedAt": "2026-12-10T16:32:04+00:00",
-      "publishedLabel": "10/12/2026"
-    },
-    {
-      "title": "“La encuesta de pobreza de los pobres”: Sturzenegger cuestionó a la UCA y reavivó una polémica con Macri",
-      "url": "https://www.perfil.com/politica/sturzenegger-cuestiono-a-la-uca-y-reavivo-una-polemica-con-macri-aAgpu5k391mP",
-      "source": "Perfil",
-      "publishedAt": "2026-12-10T14:07:18+00:00",
-      "publishedLabel": "10/12/2026"
     }
   ]
 }
