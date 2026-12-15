@@ -1,20 +1,27 @@
 {
-  "updatedAt": "2026-12-14T01:45:40-03:00",
-  "updatedLabel": "14/12/2026 01:45",
+  "updatedAt": "2026-12-15T08:06:04-03:00",
+  "updatedLabel": "15/12/2026 08:06",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
     {
-      "title": "Mauricio Macri mantiene abierta la negociación con Milei, pero deja jugar a Lacunza y dilata un acuerdo para marzo",
-      "url": "https://www.clarin.com/politica/mauricio-macri-mantiene-abierta-negociacion-milei-deja-jugar-lacunza-dilata-acuerdo-marzo_0_S0sEu8uouy.html",
-      "source": "Clarín",
-      "publishedAt": "2026-12-13T19:49:50+00:00",
-      "publishedLabel": "13/12/2026"
+      "title": "Lula dejó fuera de su jura a Milei: invitó a Cristina, Mauricio Macri y Kicillof",
+      "url": "https://nuevarioja.com.ar/politica/lula-dejo-fuera-de-su-jura-a-milei-invito-a-cristina-mauricio-macri-y-kicillof.htm",
+      "source": "Nueva Rioja",
+      "publishedAt": "",
+      "publishedLabel": ""
     },
     {
       "title": "Rutas rotas: el think tank de Macri le pasa facturas a Milei",
       "url": "https://www.perfil.com/economia/rutas-rotas-el-think-tank-de-macri-le-pasa-facturas-a-milei-aJdk81n9i7Sy",
       "source": "Perfil",
       "publishedAt": "2026-12-13T07:05:51+00:00",
+      "publishedLabel": "13/12/2026"
+    },
+    {
+      "title": "Mauricio Macri mantiene abierta la negociación con Milei, pero deja jugar a Lacunza y dilata un acuerdo para marzo",
+      "url": "https://www.clarin.com/politica/mauricio-macri-mantiene-abierta-negociacion-milei-deja-jugar-lacunza-dilata-acuerdo-marzo_0_S0sEu8uouy.html",
+      "source": "Clarín",
+      "publishedAt": "2026-12-13T19:49:50+00:00",
       "publishedLabel": "13/12/2026"
     },
     {
@@ -30,13 +37,6 @@
       "source": "El Independiente",
       "publishedAt": "",
       "publishedLabel": ""
-    },
-    {
-      "title": "Macri: “Si los argentinos vamos a seguir creyendo que nuestro futuro depende de algún iluminado, estamos perdidos”",
-      "url": "https://www.perfil.com/politica/macri-si-los-argentinos-vamos-a-seguir-creyendo-que-nuestro-futuro-depende-de-algun-iluminado-estamos-perdidos-aQKpV9T1UB7v",
-      "source": "Perfil",
-      "publishedAt": "2026-12-11T05:51:16+00:00",
-      "publishedLabel": "11/12/2026"
     }
   ]
 }
