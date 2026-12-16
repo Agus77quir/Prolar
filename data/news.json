@@ -1,8 +1,15 @@
 {
-  "updatedAt": "2026-12-16T03:52:32-03:00",
-  "updatedLabel": "16/12/2026 03:52",
+  "updatedAt": "2026-12-16T18:58:55-03:00",
+  "updatedLabel": "16/12/2026 18:58",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "Hernán Lacunza afirma que aún no hay acuerdo electoral entre el PRO y La Libertad Avanza: \"La garantía del cambio es que haya alguien preparado\"",
+      "url": "https://www.clarin.com/politica/hernan-lacunza-afirma-acuerdo-electoral-pro-libertad-avanza-garantia-cambio-alguien-preparado_0_EvBf7z5T5e.html",
+      "source": "Clarín",
+      "publishedAt": "2026-12-16T12:40:59+00:00",
+      "publishedLabel": "16/12/2026"
+    },
     {
       "title": "Lacunza reunió a dirigentes y militantes del PRO en el marco de su campaña apuntando a 2027",
       "url": "https://www.perfil.com/politica/lacunza-reunio-a-dirigentes-y-militantes-del-pro-en-el-marco-de-su-campana-apuntando-a-2027-aGx595t2WJzw",
@@ -30,13 +37,6 @@
       "source": "Nueva Rioja",
       "publishedAt": "",
       "publishedLabel": ""
-    },
-    {
-      "title": "Rutas rotas: el think tank de Macri le pasa facturas a Milei",
-      "url": "https://www.perfil.com/economia/rutas-rotas-el-think-tank-de-macri-le-pasa-facturas-a-milei-aJdk81n9i7Sy",
-      "source": "Perfil",
-      "publishedAt": "2026-12-13T07:05:51+00:00",
-      "publishedLabel": "13/12/2026"
     }
   ]
 }
