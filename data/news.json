@@ -1,8 +1,29 @@
 {
-  "updatedAt": "2026-12-15T08:06:04-03:00",
-  "updatedLabel": "15/12/2026 08:06",
+  "updatedAt": "2026-12-16T03:52:32-03:00",
+  "updatedLabel": "16/12/2026 03:52",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "Lacunza reunió a dirigentes y militantes del PRO en el marco de su campaña apuntando a 2027",
+      "url": "https://www.perfil.com/politica/lacunza-reunio-a-dirigentes-y-militantes-del-pro-en-el-marco-de-su-campana-apuntando-a-2027-aGx595t2WJzw",
+      "source": "Perfil",
+      "publishedAt": "2026-12-16T03:52:26+00:00",
+      "publishedLabel": "16/12/2026"
+    },
+    {
+      "title": "Bartolomé Abdala: “Los principales referentes del PRO y UCR van a estar alineados con LLA en 2027”",
+      "url": "https://www.perfil.com/modo-fontevecchia/bartolome-abdala-los-principales-referentes-del-pro-y-ucr-van-a-estar-alineados-con-lla-en-2027-aA3DX0m1bB2W",
+      "source": "Perfil",
+      "publishedAt": "2026-12-15T20:47:35+00:00",
+      "publishedLabel": "15/12/2026"
+    },
+    {
+      "title": "Pelea en la Ciudad: El incidente del Trambus desencadenó nuevos cruces entre el PRO y LLA",
+      "url": "https://www.perfil.com/politica/ciudad-el-incidente-del-trambus-desencadeno-nuevos-cruces-entre-el-pro-y-lla-aAp329q9rMJH",
+      "source": "Perfil",
+      "publishedAt": "2026-12-15T20:36:38+00:00",
+      "publishedLabel": "15/12/2026"
+    },
     {
       "title": "Lula dejó fuera de su jura a Milei: invitó a Cristina, Mauricio Macri y Kicillof",
       "url": "https://nuevarioja.com.ar/politica/lula-dejo-fuera-de-su-jura-a-milei-invito-a-cristina-mauricio-macri-y-kicillof.htm",
@@ -16,27 +37,6 @@
       "source": "Perfil",
       "publishedAt": "2026-12-13T07:05:51+00:00",
       "publishedLabel": "13/12/2026"
-    },
-    {
-      "title": "Mauricio Macri mantiene abierta la negociación con Milei, pero deja jugar a Lacunza y dilata un acuerdo para marzo",
-      "url": "https://www.clarin.com/politica/mauricio-macri-mantiene-abierta-negociacion-milei-deja-jugar-lacunza-dilata-acuerdo-marzo_0_S0sEu8uouy.html",
-      "source": "Clarín",
-      "publishedAt": "2026-12-13T19:49:50+00:00",
-      "publishedLabel": "13/12/2026"
-    },
-    {
-      "title": "Los gestos de Jorge Macri que acercan al PRO y a LLA",
-      "url": "https://www.perfil.com/politica/los-gestos-de-jorge-macri-que-acercan-al-pro-y-a-lla-aO7BF1i5xWWQ",
-      "source": "Perfil",
-      "publishedAt": "2026-12-12T05:33:39+00:00",
-      "publishedLabel": "12/12/2026"
-    },
-    {
-      "title": "Las Leonas le ganaron a China en el debut de la FIH Pro League 2026/2027",
-      "url": "https://www.elindependiente.com.ar/pagina.php?id=388229",
-      "source": "El Independiente",
-      "publishedAt": "",
-      "publishedLabel": ""
     }
   ]
 }
