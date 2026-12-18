@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-17T15:46:51-03:00",
-  "updatedLabel": "17/12/2026 15:46",
+  "updatedAt": "2026-12-18T15:32:56-03:00",
+  "updatedLabel": "18/12/2026 15:32",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "Carlos Del Santo asume en Pro Tejer con un diagnóstico duro: \"Fueron los tres años más duros\"",
+      "url": "https://www.perfil.com/economia/carlos-del-santo-asume-en-pro-tejer-con-un-diagnostico-duro-fueron-los-tres-anos-mas-duros-azENH2d4kkns",
+      "source": "Perfil",
+      "publishedAt": "2026-12-18T15:26:36+00:00",
+      "publishedLabel": "18/12/2026"
+    },
+    {
+      "title": "\"Lo veo a Mauricio Macri arreglando con LLA\": Bullrich tendió puentes para un acuerdo con el PRO y volvió a pedir la reactivación económica",
+      "url": "https://www.clarin.com/politica/veo-mauricio-macri-arreglando-lla-bullrich-tendio-puentes-acuerdo-pro-volvio-pedir-reactivacion-economica_0_DnDm0X46Se.html",
+      "source": "Clarín",
+      "publishedAt": "2026-12-18T15:23:28+00:00",
+      "publishedLabel": "18/12/2026"
+    },
     {
       "title": "Hernán Lacunza afirma que aún no hay acuerdo electoral entre el PRO y La Libertad Avanza: \"La garantía del cambio es que haya alguien preparado\"",
       "url": "https://www.clarin.com/politica/hernan-lacunza-afirma-acuerdo-electoral-pro-libertad-avanza-garantia-cambio-alguien-preparado_0_EvBf7z5T5e.html",
@@ -23,20 +37,6 @@
       "source": "Perfil",
       "publishedAt": "2026-12-15T20:47:35+00:00",
       "publishedLabel": "15/12/2026"
-    },
-    {
-      "title": "Pelea en la Ciudad: El incidente del Trambus desencadenó nuevos cruces entre el PRO y LLA",
-      "url": "https://www.perfil.com/politica/ciudad-el-incidente-del-trambus-desencadeno-nuevos-cruces-entre-el-pro-y-lla-aAp329q9rMJH",
-      "source": "Perfil",
-      "publishedAt": "2026-12-15T20:36:38+00:00",
-      "publishedLabel": "15/12/2026"
-    },
-    {
-      "title": "Lula dejó fuera de su jura a Milei: invitó a Cristina, Mauricio Macri y Kicillof",
-      "url": "https://nuevarioja.com.ar/politica/lula-dejo-fuera-de-su-jura-a-milei-invito-a-cristina-mauricio-macri-y-kicillof.htm",
-      "source": "Nueva Rioja",
-      "publishedAt": "",
-      "publishedLabel": ""
     }
   ]
 }
