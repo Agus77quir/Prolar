@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-18T15:32:56-03:00",
-  "updatedLabel": "18/12/2026 15:32",
+  "updatedAt": "2026-12-19T14:59:45-03:00",
+  "updatedLabel": "19/12/2026 14:59",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "Jorge Macri respaldó a la Policía porteña en su décimo aniversario: “Sin ley y sin orden no hay libertad”",
+      "url": "https://www.perfil.com/politica/jorge-macri-respaldo-a-la-policia-portena-en-su-decimo-aniversario-sin-ley-y-sin-orden-no-hay-libertad-abr0k3c5fpDC",
+      "source": "Perfil",
+      "publishedAt": "2026-12-19T15:45:18+00:00",
+      "publishedLabel": "19/12/2026"
+    },
+    {
+      "title": "Macri impuso la suspensión de las PASO y dejó heridas abiertas en el PRO",
+      "url": "https://www.perfil.com/politica/macri-impuso-la-suspension-de-las-paso-y-dejo-heridas-abiertas-en-el-pro-agsPx0e6ngUM",
+      "source": "Perfil",
+      "publishedAt": "2026-12-19T04:20:11+00:00",
+      "publishedLabel": "19/12/2026"
+    },
     {
       "title": "Carlos Del Santo asume en Pro Tejer con un diagnóstico duro: \"Fueron los tres años más duros\"",
       "url": "https://www.perfil.com/economia/carlos-del-santo-asume-en-pro-tejer-con-un-diagnostico-duro-fueron-los-tres-anos-mas-duros-azENH2d4kkns",
@@ -23,20 +37,6 @@
       "source": "Clarín",
       "publishedAt": "2026-12-16T12:40:59+00:00",
       "publishedLabel": "16/12/2026"
-    },
-    {
-      "title": "Lacunza reunió a dirigentes y militantes del PRO en el marco de su campaña apuntando a 2027",
-      "url": "https://www.perfil.com/politica/lacunza-reunio-a-dirigentes-y-militantes-del-pro-en-el-marco-de-su-campana-apuntando-a-2027-aGx595t2WJzw",
-      "source": "Perfil",
-      "publishedAt": "2026-12-16T03:52:26+00:00",
-      "publishedLabel": "16/12/2026"
-    },
-    {
-      "title": "Bartolomé Abdala: “Los principales referentes del PRO y UCR van a estar alineados con LLA en 2027”",
-      "url": "https://www.perfil.com/modo-fontevecchia/bartolome-abdala-los-principales-referentes-del-pro-y-ucr-van-a-estar-alineados-con-lla-en-2027-aA3DX0m1bB2W",
-      "source": "Perfil",
-      "publishedAt": "2026-12-15T20:47:35+00:00",
-      "publishedLabel": "15/12/2026"
     }
   ]
 }
