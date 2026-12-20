@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-19T14:59:45-03:00",
-  "updatedLabel": "19/12/2026 14:59",
+  "updatedAt": "2026-12-20T15:05:37-03:00",
+  "updatedLabel": "20/12/2026 15:05",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "El Gobierno acelera con el PRO, pero Macri mide sus debilidades y trata de condicionar a su primo",
+      "url": "https://www.perfil.com/politica/el-gobierno-acelera-con-el-pro-pero-macri-mide-sus-debilidades-y-trata-de-condicionar-a-su-primo-anmet3A6Fz4S",
+      "source": "Perfil",
+      "publishedAt": "2026-12-20T03:50:59+00:00",
+      "publishedLabel": "20/12/2026"
+    },
+    {
+      "title": "Jorge Macri activó el operativo reelección y se prepara el acuerdo con Karina Milei",
+      "url": "https://www.perfil.com/politica/jorge-macri-activo-el-operativo-reeleccion-y-se-prepara-el-acuerdo-con-karina-milei-aSX8e3Z35kei",
+      "source": "Perfil",
+      "publishedAt": "2026-12-20T03:47:37+00:00",
+      "publishedLabel": "20/12/2026"
+    },
     {
       "title": "Jorge Macri respaldó a la Policía porteña en su décimo aniversario: “Sin ley y sin orden no hay libertad”",
       "url": "https://www.perfil.com/politica/jorge-macri-respaldo-a-la-policia-portena-en-su-decimo-aniversario-sin-ley-y-sin-orden-no-hay-libertad-abr0k3c5fpDC",
@@ -11,32 +25,18 @@
       "publishedLabel": "19/12/2026"
     },
     {
+      "title": "La Cámara de Diputados bonaerense aprobó una pensión para personas trans y travestis: fuerte rechazo del PRO y La Libertad Avanza",
+      "url": "https://www.perfil.com/politica/camara-diputados-bonaerense-aprobo-pension-para-personas-trans-travestis-rechazo-pro-libertad-avanza-aq2iW5A9F1OV",
+      "source": "Perfil",
+      "publishedAt": "2026-12-19T05:32:12+00:00",
+      "publishedLabel": "19/12/2026"
+    },
+    {
       "title": "Macri impuso la suspensión de las PASO y dejó heridas abiertas en el PRO",
       "url": "https://www.perfil.com/politica/macri-impuso-la-suspension-de-las-paso-y-dejo-heridas-abiertas-en-el-pro-agsPx0e6ngUM",
       "source": "Perfil",
       "publishedAt": "2026-12-19T04:20:11+00:00",
       "publishedLabel": "19/12/2026"
-    },
-    {
-      "title": "Carlos Del Santo asume en Pro Tejer con un diagnóstico duro: \"Fueron los tres años más duros\"",
-      "url": "https://www.perfil.com/economia/carlos-del-santo-asume-en-pro-tejer-con-un-diagnostico-duro-fueron-los-tres-anos-mas-duros-azENH2d4kkns",
-      "source": "Perfil",
-      "publishedAt": "2026-12-18T15:26:36+00:00",
-      "publishedLabel": "18/12/2026"
-    },
-    {
-      "title": "\"Lo veo a Mauricio Macri arreglando con LLA\": Bullrich tendió puentes para un acuerdo con el PRO y volvió a pedir la reactivación económica",
-      "url": "https://www.clarin.com/politica/veo-mauricio-macri-arreglando-lla-bullrich-tendio-puentes-acuerdo-pro-volvio-pedir-reactivacion-economica_0_DnDm0X46Se.html",
-      "source": "Clarín",
-      "publishedAt": "2026-12-18T15:23:28+00:00",
-      "publishedLabel": "18/12/2026"
-    },
-    {
-      "title": "Hernán Lacunza afirma que aún no hay acuerdo electoral entre el PRO y La Libertad Avanza: \"La garantía del cambio es que haya alguien preparado\"",
-      "url": "https://www.clarin.com/politica/hernan-lacunza-afirma-acuerdo-electoral-pro-libertad-avanza-garantia-cambio-alguien-preparado_0_EvBf7z5T5e.html",
-      "source": "Clarín",
-      "publishedAt": "2026-12-16T12:40:59+00:00",
-      "publishedLabel": "16/12/2026"
     }
   ]
 }
