@@ -1,8 +1,15 @@
 {
-  "updatedAt": "2026-12-21T18:54:44-03:00",
-  "updatedLabel": "21/12/2026 18:54",
+  "updatedAt": "2026-12-22T17:06:54-03:00",
+  "updatedLabel": "22/12/2026 17:06",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "Fernado de Andreis: “Creo que a Macri le gustaría la fórmula Milei-Bullrich”",
+      "url": "https://www.perfil.com/modo-fontevecchia/fernado-de-andreis-creo-que-a-macri-le-gustaria-la-formula-milei-bullrich-awcp32E8YGdM",
+      "source": "Perfil",
+      "publishedAt": "2026-12-22T19:37:37+00:00",
+      "publishedLabel": "22/12/2026"
+    },
     {
       "title": "Pablo Petrecca: \"El PRO no descarta utilizar las PASO para dirimir internas del PBA\"",
       "url": "https://www.perfil.com/modo-fontevecchia/pablo-petrecca-el-pro-no-descarta-utilizar-las-paso-para-dirimir-internas-del-pba-arZoK1q2sfpR",
@@ -30,13 +37,6 @@
       "source": "Perfil",
       "publishedAt": "2026-12-20T03:47:37+00:00",
       "publishedLabel": "20/12/2026"
-    },
-    {
-      "title": "Jorge Macri respaldó a la Policía porteña en su décimo aniversario: “Sin ley y sin orden no hay libertad”",
-      "url": "https://www.perfil.com/politica/jorge-macri-respaldo-a-la-policia-portena-en-su-decimo-aniversario-sin-ley-y-sin-orden-no-hay-libertad-abr0k3c5fpDC",
-      "source": "Perfil",
-      "publishedAt": "2026-12-19T15:45:18+00:00",
-      "publishedLabel": "19/12/2026"
     }
   ]
 }
