@@ -1,8 +1,29 @@
 {
-  "updatedAt": "2026-12-22T17:06:54-03:00",
-  "updatedLabel": "22/12/2026 17:06",
+  "updatedAt": "2026-12-23T16:45:16-03:00",
+  "updatedLabel": "23/12/2026 16:45",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "Hernán Lacunza: \"Si el PRO decide ir con LLA, voy a presentar una candidatura independiente\"",
+      "url": "https://www.perfil.com/modo-fontevecchia/hernan-lacunza-si-el-pro-decide-ir-con-lla-voy-a-presentar-una-candidatura-independiente-a6BLQ8O7A05x",
+      "source": "Perfil",
+      "publishedAt": "2026-12-23T18:28:06+00:00",
+      "publishedLabel": "23/12/2026"
+    },
+    {
+      "title": "Hernán Lacunza: \"Nosotros somo el PRO original, son los disidentes como Ritondo los que se quieren ir con LLA\"",
+      "url": "https://www.perfil.com/modo-fontevecchia/hernan-lacunza-nosotros-somo-el-pro-original-son-los-disidentes-como-ritondo-los-que-se-quieren-ir-con-lla-aVbKp9a1t9dL",
+      "source": "Perfil",
+      "publishedAt": "2026-12-23T18:12:12+00:00",
+      "publishedLabel": "23/12/2026"
+    },
+    {
+      "title": "Cierre de alianzas en Chubut: por ahora los libertarios locales no cerraron con el PRO y en Casa Rosada prometen que se bajará",
+      "url": "https://www.clarin.com/politica/cierre-alianzas-chubut-ahora-libertarios-locales-cerraron-pro-casa-rosada-prometen-bajara_0_pIipvJuN6E.html",
+      "source": "Clarín",
+      "publishedAt": "2026-12-23T16:54:58+00:00",
+      "publishedLabel": "23/12/2026"
+    },
     {
       "title": "Fernado de Andreis: “Creo que a Macri le gustaría la fórmula Milei-Bullrich”",
       "url": "https://www.perfil.com/modo-fontevecchia/fernado-de-andreis-creo-que-a-macri-le-gustaria-la-formula-milei-bullrich-awcp32E8YGdM",
@@ -16,27 +37,6 @@
       "source": "Perfil",
       "publishedAt": "2026-12-21T15:15:52+00:00",
       "publishedLabel": "21/12/2026"
-    },
-    {
-      "title": "Ritondo advirtió que Lacunza no podrá ser candidato del PRO si hay acuerdo con La Libertad Avanza",
-      "url": "https://www.perfil.com/politica/ritondo-advirtio-que-lacunza-no-podra-ser-candidato-del-pro-si-hay-acuerdo-con-la-libertad-avanza-amPK56v3QwOU",
-      "source": "Perfil",
-      "publishedAt": "2026-12-20T18:58:46+00:00",
-      "publishedLabel": "20/12/2026"
-    },
-    {
-      "title": "El Gobierno acelera con el PRO, pero Macri mide sus debilidades y trata de condicionar a su primo",
-      "url": "https://www.perfil.com/politica/el-gobierno-acelera-con-el-pro-pero-macri-mide-sus-debilidades-y-trata-de-condicionar-a-su-primo-anmet3A6Fz4S",
-      "source": "Perfil",
-      "publishedAt": "2026-12-20T03:50:59+00:00",
-      "publishedLabel": "20/12/2026"
-    },
-    {
-      "title": "Jorge Macri activó el operativo reelección y se prepara el acuerdo con Karina Milei",
-      "url": "https://www.perfil.com/politica/jorge-macri-activo-el-operativo-reeleccion-y-se-prepara-el-acuerdo-con-karina-milei-aSX8e3Z35kei",
-      "source": "Perfil",
-      "publishedAt": "2026-12-20T03:47:37+00:00",
-      "publishedLabel": "20/12/2026"
     }
   ]
 }
