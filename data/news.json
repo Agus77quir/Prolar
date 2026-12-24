@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-23T16:45:16-03:00",
-  "updatedLabel": "23/12/2026 16:45",
+  "updatedAt": "2026-12-24T16:44:18-03:00",
+  "updatedLabel": "24/12/2026 16:44",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "El mensaje de fin de año de Mauricio Macri: sin pistas de su estrategia electoral, dijo que el PRO será “garante del cambio” en 2027",
+      "url": "https://www.clarin.com/politica/mensaje-fin-ano-mauricio-macri-pistas-estrategia-electoral-dijo-pro-garante-cambio-2027_0_Bx4Kzyu1nz.html",
+      "source": "Clarín",
+      "publishedAt": "2026-12-24T17:12:46+00:00",
+      "publishedLabel": "24/12/2026"
+    },
+    {
+      "title": "La AGN cuestionó al gobierno de Mauricio Macri por facilitar la \"salida récord de divisas\" de USD 86.000 millones",
+      "url": "https://www.perfil.com/economia/la-agn-cuestiono-a-macri-caputo-y-sturzenegger-por-facilitar-la-salida-record-de-divisas-de-usd-86.000-millones-afnL52I2oQSN",
+      "source": "Perfil",
+      "publishedAt": "2026-12-23T21:22:56+00:00",
+      "publishedLabel": "23/12/2026"
+    },
     {
       "title": "Hernán Lacunza: \"Si el PRO decide ir con LLA, voy a presentar una candidatura independiente\"",
       "url": "https://www.perfil.com/modo-fontevecchia/hernan-lacunza-si-el-pro-decide-ir-con-lla-voy-a-presentar-una-candidatura-independiente-a6BLQ8O7A05x",
@@ -23,20 +37,6 @@
       "source": "Clarín",
       "publishedAt": "2026-12-23T16:54:58+00:00",
       "publishedLabel": "23/12/2026"
-    },
-    {
-      "title": "Fernado de Andreis: “Creo que a Macri le gustaría la fórmula Milei-Bullrich”",
-      "url": "https://www.perfil.com/modo-fontevecchia/fernado-de-andreis-creo-que-a-macri-le-gustaria-la-formula-milei-bullrich-awcp32E8YGdM",
-      "source": "Perfil",
-      "publishedAt": "2026-12-22T19:37:37+00:00",
-      "publishedLabel": "22/12/2026"
-    },
-    {
-      "title": "Pablo Petrecca: \"El PRO no descarta utilizar las PASO para dirimir internas del PBA\"",
-      "url": "https://www.perfil.com/modo-fontevecchia/pablo-petrecca-el-pro-no-descarta-utilizar-las-paso-para-dirimir-internas-del-pba-arZoK1q2sfpR",
-      "source": "Perfil",
-      "publishedAt": "2026-12-21T15:15:52+00:00",
-      "publishedLabel": "21/12/2026"
     }
   ]
 }
