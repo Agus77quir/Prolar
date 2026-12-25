@@ -1,8 +1,15 @@
 {
-  "updatedAt": "2026-12-24T16:44:18-03:00",
-  "updatedLabel": "24/12/2026 16:44",
+  "updatedAt": "2026-12-25T16:30:58-03:00",
+  "updatedLabel": "25/12/2026 16:30",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "Milei, Bullrich, Villarruel, Macri y Kicillof saludaron a los argentinos por Navidad y dejaron guiños para 2027",
+      "url": "https://www.perfil.com/politica/milei-villarruel-macri-y-kicillof-saludaron-a-los-argentinos-por-navidad-y-dejaron-guinos-para-2027-a3cFM6V511X5",
+      "source": "Perfil",
+      "publishedAt": "2026-12-24T23:47:04+00:00",
+      "publishedLabel": "24/12/2026"
+    },
     {
       "title": "El mensaje de fin de año de Mauricio Macri: sin pistas de su estrategia electoral, dijo que el PRO será “garante del cambio” en 2027",
       "url": "https://www.clarin.com/politica/mensaje-fin-ano-mauricio-macri-pistas-estrategia-electoral-dijo-pro-garante-cambio-2027_0_Bx4Kzyu1nz.html",
@@ -29,13 +36,6 @@
       "url": "https://www.perfil.com/modo-fontevecchia/hernan-lacunza-nosotros-somo-el-pro-original-son-los-disidentes-como-ritondo-los-que-se-quieren-ir-con-lla-aVbKp9a1t9dL",
       "source": "Perfil",
       "publishedAt": "2026-12-23T18:12:12+00:00",
-      "publishedLabel": "23/12/2026"
-    },
-    {
-      "title": "Cierre de alianzas en Chubut: por ahora los libertarios locales no cerraron con el PRO y en Casa Rosada prometen que se bajará",
-      "url": "https://www.clarin.com/politica/cierre-alianzas-chubut-ahora-libertarios-locales-cerraron-pro-casa-rosada-prometen-bajara_0_pIipvJuN6E.html",
-      "source": "Clarín",
-      "publishedAt": "2026-12-23T16:54:58+00:00",
       "publishedLabel": "23/12/2026"
     }
   ]
