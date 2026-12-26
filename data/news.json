@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-25T16:30:58-03:00",
-  "updatedLabel": "25/12/2026 16:30",
+  "updatedAt": "2026-12-26T15:34:33-03:00",
+  "updatedLabel": "26/12/2026 15:34",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "El año de Macri: de buscar una alternativa a Milei a negociar el futuro con Karina",
+      "url": "https://www.perfil.com/politica/el-ano-de-macri-de-buscar-una-alternativa-a-milei-a-negociar-el-futuro-con-karina-a4UBn0x0lSB8",
+      "source": "Perfil",
+      "publishedAt": "2026-12-26T04:54:46+00:00",
+      "publishedLabel": "26/12/2026"
+    },
     {
       "title": "Milei, Bullrich, Villarruel, Macri y Kicillof saludaron a los argentinos por Navidad y dejaron guiños para 2027",
       "url": "https://www.perfil.com/politica/milei-villarruel-macri-y-kicillof-saludaron-a-los-argentinos-por-navidad-y-dejaron-guinos-para-2027-a3cFM6V511X5",
       "source": "Perfil",
       "publishedAt": "2026-12-24T23:47:04+00:00",
-      "publishedLabel": "24/12/2026"
-    },
-    {
-      "title": "El mensaje de fin de año de Mauricio Macri: sin pistas de su estrategia electoral, dijo que el PRO será “garante del cambio” en 2027",
-      "url": "https://www.clarin.com/politica/mensaje-fin-ano-mauricio-macri-pistas-estrategia-electoral-dijo-pro-garante-cambio-2027_0_Bx4Kzyu1nz.html",
-      "source": "Clarín",
-      "publishedAt": "2026-12-24T17:12:46+00:00",
       "publishedLabel": "24/12/2026"
     },
     {
@@ -25,17 +25,17 @@
       "publishedLabel": "23/12/2026"
     },
     {
+      "title": "El mensaje de fin de año de Mauricio Macri: sin pistas de su estrategia electoral, dijo que el PRO será “garante del cambio” en 2027",
+      "url": "https://www.clarin.com/politica/mensaje-fin-ano-mauricio-macri-pistas-estrategia-electoral-dijo-pro-garante-cambio-2027_0_Bx4Kzyu1nz.html",
+      "source": "Clarín",
+      "publishedAt": "2026-12-24T17:12:46+00:00",
+      "publishedLabel": "24/12/2026"
+    },
+    {
       "title": "Hernán Lacunza: \"Si el PRO decide ir con LLA, voy a presentar una candidatura independiente\"",
       "url": "https://www.perfil.com/modo-fontevecchia/hernan-lacunza-si-el-pro-decide-ir-con-lla-voy-a-presentar-una-candidatura-independiente-a6BLQ8O7A05x",
       "source": "Perfil",
       "publishedAt": "2026-12-23T18:28:06+00:00",
-      "publishedLabel": "23/12/2026"
-    },
-    {
-      "title": "Hernán Lacunza: \"Nosotros somo el PRO original, son los disidentes como Ritondo los que se quieren ir con LLA\"",
-      "url": "https://www.perfil.com/modo-fontevecchia/hernan-lacunza-nosotros-somo-el-pro-original-son-los-disidentes-como-ritondo-los-que-se-quieren-ir-con-lla-aVbKp9a1t9dL",
-      "source": "Perfil",
-      "publishedAt": "2026-12-23T18:12:12+00:00",
       "publishedLabel": "23/12/2026"
     }
   ]
