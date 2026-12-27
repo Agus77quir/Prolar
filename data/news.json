@@ -1,8 +1,15 @@
 {
-  "updatedAt": "2026-12-26T15:34:33-03:00",
-  "updatedLabel": "26/12/2026 15:34",
+  "updatedAt": "2026-12-27T15:39:50-03:00",
+  "updatedLabel": "27/12/2026 15:39",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "El PRO quiere blindar sus intendencias y se prepara para una dura pelea con LLA",
+      "url": "https://www.perfil.com/politica/el-pro-quiere-blindar-sus-intendencias-y-se-prepara-para-una-dura-pelea-con-lla-azVUm5M5NLg4",
+      "source": "Perfil",
+      "publishedAt": "2026-12-27T04:26:14+00:00",
+      "publishedLabel": "27/12/2026"
+    },
     {
       "title": "El año de Macri: de buscar una alternativa a Milei a negociar el futuro con Karina",
       "url": "https://www.perfil.com/politica/el-ano-de-macri-de-buscar-una-alternativa-a-milei-a-negociar-el-futuro-con-karina-a4UBn0x0lSB8",
@@ -30,13 +37,6 @@
       "source": "Clarín",
       "publishedAt": "2026-12-24T17:12:46+00:00",
       "publishedLabel": "24/12/2026"
-    },
-    {
-      "title": "Hernán Lacunza: \"Si el PRO decide ir con LLA, voy a presentar una candidatura independiente\"",
-      "url": "https://www.perfil.com/modo-fontevecchia/hernan-lacunza-si-el-pro-decide-ir-con-lla-voy-a-presentar-una-candidatura-independiente-a6BLQ8O7A05x",
-      "source": "Perfil",
-      "publishedAt": "2026-12-23T18:28:06+00:00",
-      "publishedLabel": "23/12/2026"
     }
   ]
 }
