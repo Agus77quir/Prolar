@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-29T18:01:18-03:00",
-  "updatedLabel": "29/12/2026 18:01",
+  "updatedAt": "2026-12-30T20:46:28-03:00",
+  "updatedLabel": "30/12/2026 20:46",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "Tras el ataque a Cuba el PRO respaldó la decisión de Trump",
+      "url": "https://www.elindependiente.com.ar/pagina.php?id=388824",
+      "source": "El Independiente",
+      "publishedAt": "",
+      "publishedLabel": ""
+    },
+    {
+      "title": "El PRO se alineó con el Gobierno por Cuba: \"Con ese aparato represor, cero piedad\"",
+      "url": "https://www.clarin.com/politica/pro-alineo-gobierno-cuba-aparato-represor-cero-piedad_0_KyanO9foxi.html",
+      "source": "Clarín",
+      "publishedAt": "2026-12-30T19:57:19+00:00",
+      "publishedLabel": "30/12/2026"
+    },
     {
       "title": "Jaime Durán Barba: “Milei aprendió de Macri la disrupción”",
       "url": "https://www.perfil.com/modo-fontevecchia/jaime-duran-barba-milei-aprendio-de-macri-la-disrupcion-aJkAS0k3yyxr",
@@ -23,20 +37,6 @@
       "source": "Perfil",
       "publishedAt": "2026-12-27T04:26:14+00:00",
       "publishedLabel": "27/12/2026"
-    },
-    {
-      "title": "El año de Macri: de buscar una alternativa a Milei a negociar el futuro con Karina",
-      "url": "https://www.perfil.com/politica/el-ano-de-macri-de-buscar-una-alternativa-a-milei-a-negociar-el-futuro-con-karina-a4UBn0x0lSB8",
-      "source": "Perfil",
-      "publishedAt": "2026-12-26T04:54:46+00:00",
-      "publishedLabel": "26/12/2026"
-    },
-    {
-      "title": "Milei, Bullrich, Villarruel, Macri y Kicillof saludaron a los argentinos por Navidad y dejaron guiños para 2027",
-      "url": "https://www.perfil.com/politica/milei-villarruel-macri-y-kicillof-saludaron-a-los-argentinos-por-navidad-y-dejaron-guinos-para-2027-a3cFM6V511X5",
-      "source": "Perfil",
-      "publishedAt": "2026-12-24T23:47:04+00:00",
-      "publishedLabel": "24/12/2026"
     }
   ]
 }
