@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-30T20:46:28-03:00",
-  "updatedLabel": "30/12/2026 20:46",
+  "updatedAt": "2026-12-31T17:45:22-03:00",
+  "updatedLabel": "31/12/2026 17:45",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "El PRO se alineó con Milei y Trump por Cuba: “Con ese aparato represor, cero piedad”",
+      "url": "https://www.perfil.com/politica/el-pro-se-alineo-con-milei-y-trump-por-cuba-con-ese-aparato-represor-cero-piedad-arSqH7D3WGMt",
+      "source": "Perfil",
+      "publishedAt": "2026-12-31T10:46:09+00:00",
+      "publishedLabel": "31/12/2026"
+    },
+    {
+      "title": "Con un dardo al kirchnerismo, Jorge Macri estiró el plazo del RIMICABA hasta el 20 de enero",
+      "url": "https://www.perfil.com/politica/jorge-macri-estiro-el-plazo-del-rimicaba-hasta-el-20-de-enero-as6O96K7enEk",
+      "source": "Perfil",
+      "publishedAt": "2026-12-31T00:20:14+00:00",
+      "publishedLabel": "30/12/2026"
+    },
     {
       "title": "Tras el ataque a Cuba el PRO respaldó la decisión de Trump",
       "url": "https://www.elindependiente.com.ar/pagina.php?id=388824",
@@ -23,20 +37,6 @@
       "source": "Perfil",
       "publishedAt": "2026-12-28T19:18:20+00:00",
       "publishedLabel": "28/12/2026"
-    },
-    {
-      "title": "Recalde propuso que el subte sea gratis en la Ciudad y Jorge Macri lo cruzó: “Ya no venden espejitos de colores a nadie”",
-      "url": "https://www.perfil.com/politica/recalde-propuso-que-el-subte-sea-gratis-en-la-ciudad-y-jorge-macri-lo-cruzo-ya-no-venden-espejitos-de-colores-a-nadie-aPNMK7p7K4Wp",
-      "source": "Perfil",
-      "publishedAt": "2026-12-28T04:01:10+00:00",
-      "publishedLabel": "28/12/2026"
-    },
-    {
-      "title": "El PRO quiere blindar sus intendencias y se prepara para una dura pelea con LLA",
-      "url": "https://www.perfil.com/politica/el-pro-quiere-blindar-sus-intendencias-y-se-prepara-para-una-dura-pelea-con-lla-azVUm5M5NLg4",
-      "source": "Perfil",
-      "publishedAt": "2026-12-27T04:26:14+00:00",
-      "publishedLabel": "27/12/2026"
     }
   ]
 }
