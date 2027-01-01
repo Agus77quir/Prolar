@@ -1,8 +1,15 @@
 {
-  "updatedAt": "2026-12-31T17:45:22-03:00",
-  "updatedLabel": "31/12/2026 17:45",
+  "updatedAt": "2027-01-01T18:06:37-03:00",
+  "updatedLabel": "01/01/2027 18:06",
   "source": "Perfil, Clarín, Nueva Rioja, El Independiente — titulares y enlaces",
   "items": [
+    {
+      "title": "Fernando de Andreis reconoció las dificultades del PRO y dejó planteada su aspiración de gobernar la Ciudad",
+      "url": "https://www.perfil.com/politica/fernando-de-andreis-reconocio-las-dificultades-del-pro-y-dejo-planteada-su-aspiracion-de-gobernar-la-ciudad-a4oyY2R2RQyG",
+      "source": "Perfil",
+      "publishedAt": "2027-01-01T15:06:29+00:00",
+      "publishedLabel": "01/01/2027"
+    },
     {
       "title": "El PRO se alineó con Milei y Trump por Cuba: “Con ese aparato represor, cero piedad”",
       "url": "https://www.perfil.com/politica/el-pro-se-alineo-con-milei-y-trump-por-cuba-con-ese-aparato-represor-cero-piedad-arSqH7D3WGMt",
@@ -30,13 +37,6 @@
       "source": "Clarín",
       "publishedAt": "2026-12-30T19:57:19+00:00",
       "publishedLabel": "30/12/2026"
-    },
-    {
-      "title": "Jaime Durán Barba: “Milei aprendió de Macri la disrupción”",
-      "url": "https://www.perfil.com/modo-fontevecchia/jaime-duran-barba-milei-aprendio-de-macri-la-disrupcion-aJkAS0k3yyxr",
-      "source": "Perfil",
-      "publishedAt": "2026-12-28T19:18:20+00:00",
-      "publishedLabel": "28/12/2026"
     }
   ]
 }
